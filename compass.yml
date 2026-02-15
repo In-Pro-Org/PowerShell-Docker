@@ -1,0 +1,16 @@
+name: PowerShell-Docker
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/36ee8afd-0dba-4d56-90c7-d656a2cbd361
+description: Repository for building PowerShell Docker images
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/In-Pro-Org/PowerShell-Docker
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
